@@ -4,7 +4,7 @@
 
 Kaggle yarışması [House Prices: Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques) (Ames, Iowa konut verisi) için regresyon hattı: veri temizleme, özellik mühendisliği, LightGBM ve Ridge modelleri ve ikisinin tek bir tahminde birleştirilmesi.
 
-Veri Madenciliği dersi için üç kişilik grup projesi (Bitlis Eren Üniversitesi, 2025 bahar dönemi). Python, scikit-learn, LightGBM; Google Colab'da çalıştırıldı.
+Veri Madenciliği dersi için üç kişilik grup projesi. Python, scikit-learn, LightGBM; Google Colab'da çalıştırıldı.
 
 ## İş akışı
 
