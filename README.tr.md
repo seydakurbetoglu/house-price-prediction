@@ -58,7 +58,3 @@ jupyter notebook house_price_prediction.ipynb
 ## Yapay zeka kullanımı
 
 Bu dokümantasyonun yazımında yapay zeka asistanlarından yararlanılmıştır.
-
-## Yazarlar
-
-Üç kişilik grup projesi. Depo sahibi: Şeydanur Kurbetoğlu, Bilgisayar Mühendisliği mezunu, Bitlis Eren Üniversitesi.
