@@ -4,7 +4,7 @@
 
 Regression pipeline for the Kaggle competition [House Prices: Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques) (Ames, Iowa housing data): data cleaning, feature engineering, a LightGBM model and a Ridge model, blended into one submission.
 
-Group project of three students for the Data Mining course (Bitlis Eren University, spring 2025). Python, scikit-learn, LightGBM, run in Google Colab.
+Group project of three students for the Data Mining course. Python, scikit-learn, LightGBM, run in Google Colab.
 
 ## Pipeline
 
@@ -58,7 +58,3 @@ jupyter notebook house_price_prediction.ipynb
 ## AI usage
 
 AI assistants were used to help write this documentation.
-
-## Authors
-
-Group project by three students. Repository owner: Şeydanur Kurbetoğlu, Computer Engineering graduate, Bitlis Eren University.
